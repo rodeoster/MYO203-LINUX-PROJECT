@@ -6,9 +6,9 @@
 
  BTKA AKADEMI SERTIFIKALARI:
 
- 1. [Version Kontrolleri: Git ve GitHub](https://www.btkakademi.gov.tr/portal/certificate/validate? certificateId=1kZCeJaPjb)
+ 1. [Version Kontrolleri: Git ve GitHub](https://www.btkakademi.gov.tr/portal/certificate/validate?certificateId=1kZCeJaPjb)
 
- 2. [Kali Linux](https://www.btkakademi.gov.tr/portal/certificate/validate? certificateId=2e574822-d2e3-4ba3-a0be-82dbfdbcfd6f)
+ 2. [Kali Linux](https://www.btkakademi.gov.tr/portal/certificate/validate?certificateId=2e574822-d2e3-4ba3-a0be-82dbfdbcfd6f)
 
 
 
